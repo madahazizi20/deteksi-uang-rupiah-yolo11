@@ -1,0 +1,13 @@
+names:
+- 10.000 Rupiah
+- 100.000 Rupiah
+- 1000 Rupiah
+- 20.000 Rupiah
+- 2000 Rupiah
+- 50.000 Rupiah
+- 5000 Rupiah
+- 75.000 Rupiah
+path: D:/SEMESTER5/KECERDASAN BUATAN/UAS
+test: test/images
+train: train/images
+val: valid/images

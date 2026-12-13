@@ -1,0 +1,10 @@
+﻿__pycache__/
+*.pyc
+train/
+valid/
+test/
+foto_uji/
+runs/detect/
+runs/uji_baru/
+runs/uji_test/
+yolo11n.pt
